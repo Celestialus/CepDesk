@@ -19,18 +19,23 @@ sleep 1
 
 export PULSE_SERVER=127.0.0.1
 
-# Kurulum modunu belirle (varsayilan: native)
+# Kurulum modunu ve dagitimi belirle (varsayilan: native / debian)
 MODE="native"
 if [ -f "$HOME/.cepdesk_mode" ]; then
     MODE=$(cat "$HOME/.cepdesk_mode")
 fi
 
+DISTRO="debian"
+if [ -f "$HOME/.cepdesk_distro" ]; then
+    DISTRO=$(cat "$HOME/.cepdesk_distro")
+fi
+
 if [ "$MODE" = "proot" ]; then
-    echo "PRoot-Distro (Debian XFCE) baslatiliyor..."
-    proot-distro login debian --shared-tmp -- env DISPLAY=:0 PULSE_SERVER=127.0.0.1 dbus-launch --exit-with-session startxfce4 >/dev/null 2>&1 &
+    echo "PRoot-Distro ($DISTRO XFCE) baslatiliyor..."
+    proot-distro login "$DISTRO" --shared-tmp -- env DISPLAY=:0 PULSE_SERVER=127.0.0.1 dbus-launch --exit-with-session startxfce4 >/dev/null 2>&1 &
 else
     echo "Native Desktop (Termux XFCE) baslatiliyor..."
     env DISPLAY=:0 dbus-launch --exit-with-session xfce4-session >/dev/null 2>&1 &
 fi
 
-exit 0d
+exit 0

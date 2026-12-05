@@ -1,3 +1,14 @@
+&lt;div align=&quot;center&quot;&gt;
+  &lt;img src=&quot;CepDesk.png&quot; alt=&quot;CepDesk Logo&quot; width=&quot;220&quot; /&gt;
+  &lt;h1&gt;CepDesk&lt;/h1&gt;
+  &lt;p&gt;&lt;strong&gt;Android cihazlar için Türkçe, tek komutla otomatik Linux masaüstü kurulum aracı&lt;/strong&gt;&lt;/p&gt;
+  &lt;p&gt;
+    &lt;img src=&quot;https://img.shields.io/badge/Platform-Android%2012%2B-3DDC84?style=for-the-badge&amp;logo=android&amp;logoColor=white&quot; alt=&quot;Android 12+&quot; /&gt;
+    &lt;img src=&quot;https://img.shields.io/badge/Ortam-Termux%20%26%20X11-000000?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white&quot; alt=&quot;Termux&quot; /&gt;
+    &lt;img src=&quot;https://img.shields.io/badge/Masa%C3%BCst%C3%BC-XFCE%20(%C3%87oklu%20Da%C4%9F%C4%B1t%C4%B1m)-00A8E8?style=for-the-badge&amp;logo=xfce&amp;logoColor=white&quot; alt=&quot;XFCE&quot; /&gt;
+    &lt;img src=&quot;https://img.shields.io/badge/Durum-Geli%C5%9Ftirme%20A%C5%9Famas%C4%B1nda-orange?style=for-the-badge&quot; alt=&quot;Geliştirme Aşamasında&quot; /&gt;
+  &lt;/p&gt;
+&lt;/div&gt;
 
 ---
 

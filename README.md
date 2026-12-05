@@ -1,15 +1,15 @@
-<div align="center">
-  <img src="CepDesk.png" alt="CepDesk Logo" width="220" />
-  <h1>CepDesk</h1>
-  <p><strong>Android cihazlar için Türkçe, tek komutla otomatik Linux masaüstü kurulum aracı</strong></p>
+&lt;div align=&quot;center&quot;&gt;
+  &lt;img src=&quot;CepDesk.png&quot; alt=&quot;CepDesk Logo&quot; width=&quot;220&quot; /&gt;
+  &lt;h1&gt;CepDesk&lt;/h1&gt;
+  &lt;p&gt;&lt;strong&gt;Android cihazlar için Türkçe, tek komutla otomatik Linux masaüstü kurulum aracı&lt;/strong&gt;&lt;/p&gt;
 
-  <p>
-    <img src="https://img.shields.io/badge/Platform-Android%2012%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 12+" />
-    <img src="https://img.shields.io/badge/Ortam-Termux%20%26%20X11-000000?style=for-the-badge&logo=gnubash&logoColor=white" alt="Termux" />
-    <img src="https://img.shields.io/badge/Masaüstü-XFCE%20(Debian)-00A8E8?style=for-the-badge&logo=xfce&logoColor=white" alt="XFCE" />
-    <img src="https://img.shields.io/badge/Durum-Geliştirme%20Aşamasında-orange?style=for-the-badge" alt="Geliştirme Aşamasında" />
-  </p>
-</div>
+  &lt;p&gt;
+    &lt;img src=&quot;https://img.shields.io/badge/Platform-Android%2012%2B-3DDC84?style=for-the-badge&amp;logo=android&amp;logoColor=white&quot; alt=&quot;Android 12+&quot; /&gt;
+    &lt;img src=&quot;https://img.shields.io/badge/Ortam-Termux%20%26%20X11-000000?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white&quot; alt=&quot;Termux&quot; /&gt;
+    &lt;img src=&quot;https://img.shields.io/badge/Masaüstü-XFCE%20(Çoklu%20Dağıtım)-00A8E8?style=for-the-badge&amp;logo=xfce&amp;logoColor=white&quot; alt=&quot;XFCE&quot; /&gt;
+    &lt;img src=&quot;https://img.shields.io/badge/Durum-Geliştirme%20Aşamasında-orange?style=for-the-badge&quot; alt=&quot;Geliştirme Aşamasında&quot; /&gt;
+  &lt;/p&gt;
+&lt;/div&gt;
 
 ---
 
@@ -24,12 +24,11 @@
 
 ## ✨ Özellikler
 
-* **Otomatik Dağıtım Kurulumu:** `PRoot-Distro` altyapısı ile hızlı ve sorunsuz Debian kurulumu.
-* **Hafif Masaüstü Ortamı:** Mobil cihazlarda yüksek performans sunan **XFCE** masaüstü arayüzü.
+* **Çoklu Dağıtım Desteği:** `PRoot-Distro` altyapısı ile **Debian**, **Ubuntu**, **Arch Linux**, **Fedora** ve **Alpine Linux** için tek tıkla otomatik kurulum.
+* **Hafif Masaüstü Ortamı:** Tüm dağıtımlarda mobil cihazlarda yüksek performans sunan **XFCE** masaüstü arayüzü otomatik olarak kurulur.
 * **Görüntü ve Ses Desteği:** Akıcı görüntü için **Termux:X11** ve tam ses aktarımı için **PulseAudio** yapılandırması.
-* **Native Desktop Desteği:** Doğrudan yerel masaüstü entegrasyonu.
-* **Hazır Web Tarayıcısı:** Masaüstü deneyimine doğrudan başlamanız için ön yüklü **Chromium**.
-* **Tek Komutla Başlatma:** Kurulum sonrası masaüstünü otomatik başlatma kolaylığı.
+* **Native Desktop Desteği:** Doğrudan yerel Termux XFCE masaüstü entegrasyonu (Chromium ile).
+* **Tek Komutla Başlatma:** Kurulan dağıtımı otomatik algılayıp masaüstünü başlatan `./start.sh` betiği.
 
 ---
 
@@ -39,8 +38,8 @@ Kuruluma başlamadan önce cihazınızın **Android 12 veya üzeri** bir sürüm
 
 | Uygulama | Açıklama | İndirme Bağlantısı |
 | :--- | :--- | :--- |
-| **Termux** | Ana terminal ortamı | [GitHub Releases](https://github.com/termux/termux-app/releases) |
-| **Termux:X11** | Masaüstü görüntüleme istemcisi | [GitHub Releases (Nightly)](https://github.com/termux/termux-x11/releases/tag/nightly) |
+| **Termux** | Ana terminal ortamı | [GitHub Releases](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Ftermux%2Ftermux-app%2Freleases) |
+| **Termux:X11** | Masaüstü görüntüleme istemcisi | [GitHub Releases (Nightly)](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Ftermux%2Ftermux-x11%2Freleases%2Ftag%2Fnightly) |
 
 > [!IMPORTANT]
 > **APK İmza Uyumluluğu:** Termux ve Termux:X11 uygulamalarını **aynı kaynaktan** (ikisini de GitHub üzerinden veya ikisini de F-Droid üzerinden) indirin. Farklı kaynaklardan indirilen uygulamaların imza anahtarları uyuşmayacağı için kurulum sırasında hata alırsınız.
@@ -57,6 +56,14 @@ Aşağıdaki komutu kopyalayıp Termux'a yapıştırın ve çalıştırın:
 ```bash
 wget -O install.sh https://raw.githubusercontent.com/Celestialus/CepDesk/refs/heads/main/install.sh && bash install.sh
 ```
+
+Açılan menüden kurmak istediğiniz ortamı seçin:
+1. **Native Desktop** (Termux XFCE)
+2. **Debian** (XFCE)
+3. **Ubuntu** (XFCE)
+4. **Arch Linux** (XFCE)
+5. **Fedora** (XFCE)
+6. **Alpine Linux** (XFCE)
 
 ### 2. Masaüstünü Başlatın (İlk Açılış)
 Kurulum tamamlandıktan sonra başlatma betiğini indirip çalıştırmak için şu komutu girin:
@@ -88,9 +95,9 @@ Our goal is to simplify complex installation commands into an automated setup, m
 
 ## 🙏 İlham ve Teşekkür
 
-Bu proje, **LinuxDroidMaster** tarafından geliştirilen açık kaynaklı [Termux-Desktops](https://github.com/LinuxDroidMaster/Termux-Desktops) projesinden esinlenerek hazırlanmıştır.
+Bu proje, **LinuxDroidMaster** tarafından geliştirilen açık kaynaklı [Termux-Desktops](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FLinuxDroidMaster%2FTermux-Desktops) projesinden esinlenerek hazırlanmıştır.
 
-* **GitHub:** [LinuxDroidMaster/Termux-Desktops](https://github.com/LinuxDroidMaster/Termux-Desktops)
-* **YouTube:** [@LinuxDroidMaster](https://www.youtube.com/@LinuxDroidMaster)
+* **GitHub:** [LinuxDroidMaster/Termux-Desktops](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FLinuxDroidMaster%2FTermux-Desktops)
+* **YouTube:** [@LinuxDroidMaster](https://www.google.com/search?q=https%3A%2F%2Fwww.youtube.com%2F%40LinuxDroidMaster)
 
 Orijinal projenin geliştiricisine ve katkıda bulunan herkese teşekkürler.
